@@ -177,10 +177,13 @@ function displayData(contacts) {
   }
 
   document.getElementById("rowData").innerHTML = box;
+
+  updateDashboard();
+updateSidebar();
 }
 
-updateDashboard();
-updateSidebar();
+
+
 saveContactButton.addEventListener("click", addContact);
 updateContactButton.addEventListener("click", updateContact);
 
@@ -219,8 +222,7 @@ function deleteContact(index) {
       });
     }
   });
-  updateDashboard();
-  updateSidebar();
+ displayData(contactsList)
 }
 // SEARCH
 function search() {
